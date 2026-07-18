@@ -30,6 +30,7 @@ are **pure instructions** — zero setup, fully portable. A few skills assume sp
 |-------|--------------|
 | [meeting-synthesizer](./meeting-synthesizer) | Cross-meeting synthesis of a transcript series — decisions, action items, leadership signals, conflict detection |
 | [causal](./causal) | Pearl-discipline causal harness — forces a five-step chain before settling on any "why did X happen" explanation |
+| [claim-labeling](./claim-labeling) | Epistemic-provenance harness — labels every claim `[DATA]` / `[TRAINING]` / `[HYPOTHESIS]` so verified facts, recalled knowledge, and guesses can't blur together |
 | [brainstorming](./brainstorming) | Structured ideation before creative work — diverge, then converge, before building |
 | [requirements-builder](./requirements-builder) | Turn a feature idea into user stories with acceptance criteria, edge cases, and scope boundaries |
 
