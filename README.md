@@ -31,6 +31,8 @@ are **pure instructions** — zero setup, fully portable. A few skills assume sp
 | [meeting-synthesizer](./meeting-synthesizer) | Cross-meeting synthesis of a transcript series — decisions, action items, leadership signals, conflict detection |
 | [causal](./causal) | Pearl-discipline causal harness — forces a five-step chain before settling on any "why did X happen" explanation |
 | [claim-labeling](./claim-labeling) | Epistemic-provenance harness — labels every claim `[DATA]` / `[TRAINING]` / `[HYPOTHESIS]` so verified facts, recalled knowledge, and guesses can't blur together |
+| [estimation](./estimation) | Fermi back-of-the-envelope harness — decompose into factors, carry a range through each, return a confidence interval instead of a false-precision point number |
+| [decision-log](./decision-log) | Commitment-discipline harness — capture a decision with its options, assumptions, reversibility, and the observable trigger that means it's time to revisit |
 | [brainstorming](./brainstorming) | Structured ideation before creative work — diverge, then converge, before building |
 | [requirements-builder](./requirements-builder) | Turn a feature idea into user stories with acceptance criteria, edge cases, and scope boundaries |
 
@@ -56,6 +58,7 @@ are **pure instructions** — zero setup, fully portable. A few skills assume sp
 | [monthly-plan](./monthly-plan) | Monthly synthesis + content planning | A notes vault |
 | [quarterly-plan](./quarterly-plan) | Quarterly deep review + focus areas for the next 12 weeks | A notes vault |
 | [journal-process](./journal-process) | Clean up voice-journal recordings or pasted transcripts | A notes vault |
+| [concept-compiler](./concept-compiler) | Compile scattered sources on one concept into a single page — deduplicated, synthesized, with contradictions surfaced as explicit tensions and provenance preserved | A notes vault (`$VAULT_ROOT`) or a provided file set |
 | [notebooklm](./notebooklm) | Import NotebookLM notebooks into an Obsidian vault as linked knowledge graphs | Obsidian + NotebookLM |
 
 > The planning/notes skills reference a `$VAULT_ROOT` — point it at your own notes folder
