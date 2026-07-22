@@ -74,6 +74,11 @@ Stop consuming, start authoring. Either:
 - **You'll know it worked when:** you ran the loop with *your* rubric, or another person could
   follow your skill and do the job the way you do it. You're authoring, not just consuming.
 
+> [!TIP]
+> Want the guided version of this capstone? The
+> **[build-your-first-agent workshop](../build-your-first-agent)** walks you (and friends)
+> through writing an agent in four layers, with its own [exercise ladder](../build-your-first-agent/exercises.md).
+
 ---
 
 Finished all five? You've gone from "I only chat" to "I run — and write — skills." Consider

@@ -16,6 +16,8 @@ You don't need to install anything to begin. The first win works in any chat box
    - Coders → [set up a CLI agent](./track-a-cli-agent.md) (Claude Code, Codex, or any)
    - Knowledge workers → [set up a notes vault](./track-b-notes-vault.md) (Obsidian)
 4. **[The full map](./the-full-map.md)** — every skill, by tier, with what each needs.
+5. **[Build your first agent](../build-your-first-agent)** — a ~1-hour workshop (solo or with
+   friends): build a small agent in four layers, then remix it into your own.
 
 Want to *do* rather than read? Every page ends with a **Try this**. They're collected in
 **[exercises.md](./exercises.md)** as a checklist you can work through — five small wins, each
