@@ -8,6 +8,8 @@ so they work with any agent that can load skill files.
 
 > **New to this?** Start with the **[guide](./docs/start-here)** — go from "I only chat with an
 > LLM" to running skills, with a hands-on first win in ~10 minutes (no install).
+> **Ready to write one?** Run the **[build-your-first-agent workshop](./docs/build-your-first-agent)**
+> — a ~1-hour exercise (great with friends) that builds an agent in four layers, then remixes it.
 > **Just want a skill?** Jump to **[Skills](#skills)** below.
 
 ## Works with
