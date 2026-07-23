@@ -44,7 +44,9 @@ The workshop is building it in layers; the layers are the lesson.
 
 ## Part 1 — Job + procedure (v0.1, ~15 min)
 
-Everyone opens a blank note and writes this — typing it matters more than copying it:
+Everyone opens a blank note and writes this — typing it matters more than copying it (running
+behind, or someone's fighting the formatting? copy the block instead — the lesson is in the
+*procedure*, not the transcription):
 
 ```markdown
 ---
@@ -96,8 +98,13 @@ and fill in your real household. Then change step 1 of your procedure:
 1. Read references/preferences.md. Only if it's missing, ask at most THREE questions (...).
 ```
 
-Run it again — paste the preferences below the skill (or drop the file in, CLI folks). It
-should ask you **nothing** and the "why it fits" column should quote *your* file back at you.
+**Start a fresh chat first** — this matters. A chat you already ran Part 1 in still remembers
+your answers, so it would "ask nothing" *whether or not it read the file* — and you'd learn
+nothing. New chat, paste skill + preferences, and the behavior change is now attributable to
+the file. (CLI folks: the file's already on disk; just start a new session.)
+
+Run it — paste the preferences below the skill (or drop the file in, CLI folks). It should ask
+you **nothing** and the "why it fits" column should quote *your* file back at you.
 
 **The lesson:** configuration is what makes one skill serve many people. Your file and your
 friend's file, same agent, different dinners. (This is why populated config files stay local
@@ -118,9 +125,10 @@ procedure:
    and a blank verdict. Append-only — never touch old rows.
 ```
 
-To test it *now* instead of waiting two weeks: fake a history. Paste a log with three entries
-— mark one `never again` — and ask for a plan. The banned dish must not appear, and the plan
-should *tell you* it's steering by your verdicts.
+To test it *now* instead of waiting two weeks: fake a history. **In a fresh chat** (so the only
+"past" the agent has is the log you hand it — not leftovers from your earlier runs), paste a log
+with three entries — mark one `never again` — and ask for a plan. The banned dish must not
+appear, and the plan should *tell you* it's steering by your verdicts.
 
 > [!NOTE]
 > No files in a chat box? Memory is just text you carry: the agent outputs the updated log,
@@ -139,7 +147,8 @@ self-check that runs **before it shows you anything**:
    - [ ] No repeats within 14 days; nothing marked "never again".
    - [ ] Every non-staple ingredient of every dish is on the grocery list.
    - [ ] Every weeknight dish fits the time budget, or carries a flag saying why not.
-   State the result in one line: "Self-check: 4/4 passed."
+   - [ ] Every "why it fits" cites a real preference or log entry, not generic praise.
+   State the result in one line: "Self-check: 5/5 passed."
 ```
 
 Test it by *sabotage*: add a fake dietary rule that contradicts a dish it just planned
@@ -189,6 +198,14 @@ Running this with friends:
   "read the preferences file first"); it asks five questions instead of three (the budget is
   in the skill — point at the line and re-run); chat-mode folks lose their log (that's the
   cue for the memory-is-a-file-you-carry point, and for Track A).
+- **The dirty-context trap (the one that quietly ruins Parts 2–3):** if someone's config or
+  memory layer "works" but the behavior didn't visibly *change*, they're almost always in a
+  reused chat that still remembers earlier answers — so they can't tell the file did anything.
+  The fix is always "start a new chat, paste skill + file, run again." Call this out before
+  Part 2, not after it confuses someone.
+- **Broken frontmatter:** if an agent seems to ignore the skill entirely, the symptom is
+  usually a mangled YAML header — a missing `---` fence or a mis-indented line from hand-typing.
+  Have them copy the Part 1 block verbatim rather than hunt for the typo.
 - **Close with the remix table**, and have each person say out loud which agent they'll
   build. A named intention survives the week; "that was fun" doesn't.
 
