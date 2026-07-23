@@ -24,8 +24,9 @@ CLI agent, with no preferences file, and ask it to plan the week.
 
 ### ⬜ 2. Break it on purpose
 
-Agents fail at contradictions, so hand it one. Put an impossible pair in your preferences —
-`vegetarian` as a hard rule *and* `salmon` in the cuisines-we-love list — and ask for a plan.
+Agents fail at contradictions, so hand it one. Put an impossible pair in your preferences'
+**hard rules** — `vegetarian`, *and* "every dinner must include something the kid will eat, and
+right now she'll only touch chicken." Ask for a plan.
 
 - **You'll know it worked when:** the agent **surfaces the conflict and asks** (or resolves it
   with an explicit, stated assumption) instead of silently picking a side. If it silently
@@ -41,8 +42,8 @@ Pick a rule the skill doesn't have — a weekly grocery budget, "one dish must b
 preferences file (the value), the procedure (the behavior), and the self-check (the test).
 
 - **You'll know it worked when:** the plan visibly obeys the rule, **and** the self-check line
-  now reads one higher (e.g. "5/5 passed"). If you only changed the procedure, you got
-  obedience without a test — that's the lesson.
+  now reads one higher (the answer key ships five checks, so yours should read "6/6 passed").
+  If you only changed the procedure, you got obedience without a test — that's the lesson.
 
 ---
 

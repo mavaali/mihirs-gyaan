@@ -32,7 +32,9 @@ supermarket; correct me if not." Never silently invent a preference.
 
 ### 2. Load memory
 
-Read `references/meal-log.md` if it exists. Rules:
+Read `references/meal-log.md` if it exists. Compute recency against **today's date** — if you
+don't know it, assume one, state it out loud ("assuming today is 2026-07-22"), and use that.
+Rules:
 
 - **No main dish repeats within 14 days.**
 - A dish marked `never again` is banned permanently.
@@ -66,8 +68,9 @@ and hope.
 - [ ] No main repeats the last 14 days of the log; nothing marked `never again`.
 - [ ] Every non-staple ingredient of every dish appears on the grocery list.
 - [ ] Every weeknight dish fits the active-time budget, or carries an explicit flag.
+- [ ] Every "why it fits" cites a specific preference or log entry, not generic praise.
 
-State that the checks passed (one line — "Self-check: 4/4 passed"). If you had to assume
+State that the checks passed (one line — "Self-check: 5/5 passed"). If you had to assume
 something in step 1, restate the assumption here.
 
 ### 6. Update memory
